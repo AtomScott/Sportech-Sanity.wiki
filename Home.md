@@ -1,6 +1,6 @@
 ようこそ、Sportech Sanity Wikiへ
 
-![Imgur](https://i.imgur.com/aUC6tLC.png)
+![Imgur](https://i.imgur.com/aUC6tLC.png?1)
 
 Sportech Sanityとは、有志の人たちで運営しているスポーツのテクノロジー（データ分析・科学分析）に関する研究論文を集め、日本語で紹介し合うウェブサイトになっています。
 
