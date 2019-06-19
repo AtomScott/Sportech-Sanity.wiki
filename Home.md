@@ -10,7 +10,7 @@
 
 Sportech Sanityにはさらにタグ絞り込みや検索機能も実装されているので、使うと便利かと思います。
 
-→タグ絞り込みや検索機能の使い方はこちら。
+→タグ絞り込みや検索機能の使い方は[こちら](https://github.com/AtomScott/Sportech-Sanity/wiki/%E3%82%BF%E3%82%B0%E7%B5%9E%E3%82%8A%E8%BE%BC%E3%81%BF%E3%82%84%E6%A4%9C%E7%B4%A2)。
 
 Have fun!
 
